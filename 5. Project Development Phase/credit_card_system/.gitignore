@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPYNB checkpoints
+.ipynb_checkpoints
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data files (large)
+data/raw/*.csv
+data/processed/*.csv
+*.csv
+
+# Saved Models (large)
+models/*.pkl
+*.pkl
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
